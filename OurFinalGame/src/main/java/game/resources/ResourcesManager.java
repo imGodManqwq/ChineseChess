@@ -34,7 +34,7 @@ public class ResourcesManager
         img_pool.put(ResID.rG, new Image("img/qizi/gg.png"));
         img_pool.put(ResID.rF, new Image("img/qizi/ff.png"));
         img_pool.put(ResID.selected_frame, new Image("img/selected.png"));
-        img_pool.put(ResID.reachable_frame, new Image("img/reachable.png"));;
+        img_pool.put(ResID.reachable_frame, new Image("img/reachable.png"));
         img_pool.put(ResID.tool_btn_restart, new Image("img/tool_btn_restart.png"));
         img_pool.put(ResID.tool_btn_retry, new Image("img/tool_btn_retry.png"));
         img_pool.put(ResID.tool_btn_exit, new Image("img/tool_btn_exit.png"));
