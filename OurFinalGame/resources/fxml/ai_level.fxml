@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="858.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controller.LevelController">
+   <children>
+      <Pane prefHeight="858.0" prefWidth="640.0">
+         <children>
+            <ImageView fitHeight="858.0" fitWidth="640.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/menu_background.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="normal_btn" fitHeight="65.0" fitWidth="242.0" layoutX="199.0" layoutY="485.0" onMouseClicked="#normal_clicked" onMouseEntered="#normal_entered" onMouseExited="#normal_exited" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/normal_btn.png" />
+               </image></ImageView>
+            <Label layoutX="128.0" layoutY="132.0" text="难度选择" textFill="#11d32e">
+               <font>
+                  <Font size="96.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="easy_btn" fitHeight="65.0" fitWidth="242.0" layoutX="199.0" layoutY="365.0" onMouseClicked="#easy_clicked" onMouseEntered="#easy_entered" onMouseExited="#easy_exited" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/easy_btn.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="back_btn" fitHeight="65.0" fitWidth="242.0" layoutX="199.0" layoutY="681.0" onMouseClicked="#back_clicked" onMouseEntered="#back_entered" onMouseExited="#back_exited" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/back_btn.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

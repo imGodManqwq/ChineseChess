@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="858.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controller.RegisterController">
+   <children>
+      <Pane prefHeight="858.0" prefWidth="640.0">
+         <children>
+            <ImageView fitHeight="858.0" fitWidth="640.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/menu_background.jpg" />
+               </image>
+            </ImageView>
+            <TextField fx:id="id_register" layoutX="256.0" layoutY="310.0" prefHeight="55.0" prefWidth="242.0" promptText="请输入账号">
+               <font>
+                  <Font size="24.0" />
+               </font></TextField>
+            <Label layoutX="297.0" layoutY="122.0" text="账户注册" textFill="#11d32e">
+               <font>
+                  <Font size="72.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="register_btn" fitHeight="65.0" fitWidth="242.0" layoutX="199.0" layoutY="608.0" onMouseClicked="#register_clicked" onMouseEntered="#register_entered" onMouseExited="#register_exited" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/login&amp;regist/register_btn.png" />
+               </image></ImageView>
+            <TextField fx:id="password_register" layoutX="256.0" layoutY="490.0" prefHeight="55.0" prefWidth="242.0" promptText="请输入密码">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="name_register" layoutX="256.0" layoutY="400.0" prefHeight="55.0" prefWidth="242.0" promptText="请输入昵称">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </TextField>
+            <Label layoutX="130.0" layoutY="314.0" prefHeight="47.0" prefWidth="110.0" text="账户：" textFill="#11d32e">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <Label layoutX="130.0" layoutY="404.0" prefHeight="47.0" prefWidth="110.0" text="昵称：" textFill="#11d32e">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <Label layoutX="130.0" layoutY="494.0" prefHeight="47.0" prefWidth="110.0" text="密码：" textFill="#11d32e">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="237.0" fitWidth="249.0" layoutX="37.0" layoutY="53.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/main_icon.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
